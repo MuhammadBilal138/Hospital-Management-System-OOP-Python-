@@ -1,2 +1,18 @@
 # Hospital-Management-System-OOP-Python-
-A console-based Hospital Management System built with Python OOP. Features include patient &amp; doctor records, appointment scheduling, and patient history management. Uses classes, inheritance, and file handling for secure, modular, and easy-to-use design.
+A console-based Hospital Management System built using Python and Object-Oriented Programming (OOP) concepts. This project allows users to efficiently manage hospital operations, including patient registration, appointment scheduling, doctor records, and patient history management.
+
+Key Features:
+
+Add, update, and view patient and doctor records.
+
+Schedule and manage appointments.
+
+Maintain patient history and medical records.
+
+Implemented using classes, objects, and inheritance for modular and scalable design.
+
+File handling for storing and retrieving data securely.
+
+Simple, menu-driven console interface for easy navigation.
+
+Technologies Used: Python, OOP, File Handling
